@@ -18,6 +18,7 @@ We are Computer Engineering students who believe that learning should extend bey
 This project reflects our effort to transform our academic knowledge into practical modern software engineering experience.
 
 Each team member is responsible for a specific module, which helps us collaborate efficiently and avoid code conflicts.
+For more detailed information about team roles and responsibilities, please visit the [Team & Responsibilities](Team-&-Responsibilities) page.
 
 ---
 
