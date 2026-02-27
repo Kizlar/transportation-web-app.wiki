@@ -48,7 +48,7 @@ Implements endpoints accessible without authentication.
 ## Passenger Operations
 
 ### Responsible Team Member
-Mina Özdoğan | [text](url) | [text](url) | [text](url)
+Mina Özdoğan | minazdgn203@gmail.com | [github.com/minaozdogan](https://github.com/minaozdogan) | [text](url)
 
 ### Scope
 Handles all passenger-specific operations and user-owned data.
