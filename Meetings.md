@@ -53,4 +53,9 @@ This section contains meeting summaries and decisions taken during the project.
 - Decision of the branch design
 
 ## Decisions Taken
-- 
+- Each team member will start developing on their own branch.
+
+---
+
+# Meeting 5
+- Date : 5 March 2026
