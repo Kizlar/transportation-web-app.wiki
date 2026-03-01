@@ -16,7 +16,7 @@ This approach allows each member to focus on a complete feature set, from contro
 ## Authentication & Security
 
 ### Responsible Team Member
-Ayça Görgülü | [text](url) | [text](url) | [text](url)
+Ayça Görgülü | aycagorgulu07@gmail.com | [github.com/aycagorgulu](https://github.com/aycagorgulu) | [linkedin.com/ayça-görgülü](https://www.linkedin.com/in/ay%C3%A7a-g%C3%B6rg%C3%BCl%C3%BC-a589a7327/)
 
 ### Scope
 Manages system-wide security rules and protects restricted endpoints.
